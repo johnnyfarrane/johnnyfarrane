@@ -1,5 +1,20 @@
-# 💫 About Me:
-I’m currently working on a Spotify website built with HTML, CSS, and JavaScript.<br>I'm looking for help with Improving my JavaScript<br>I’m currently learning Machine Learning, Artificial Intelligence, and how to integrate AI concepts into modern web projects.<br>Ask me about Front‑end basics, UI ideas, project structure, or anything web‑dev related.<br>Fun fact I love turning simple ideas into clean, modern interfaces
+👨‍💻 About Me
+
+Hi! I'm Johnny El Farrane, a Web Developer passionate about building modern, interactive and user-friendly applications.
+
+🚀 Currently working on: A Restaurant Management Dashboard designed to simplify restaurant operations, featuring:
+
+📊 Dashboard with business statistics and analytics.
+🍽️ Menu and product management.
+📦 Order and reservation management.
+👥 Customer and staff management.
+💰 Sales and revenue tracking.
+
+💡 Interested in Web Development, Artificial Intelligence, Machine Learning and building real-world software solutions.
+
+📚 Currently improving my skills in JavaScript, Python, PHP, SQL and modern web technologies.
+
+🤝 Always open to collaboration, new challenges and exciting projects!
 
 
 ## 🌐 Socials:
